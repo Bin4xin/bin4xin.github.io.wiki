@@ -5,14 +5,10 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [
-      "Git操作:-Git-push.md",
-      "Git操作:-Git全局禁止上传.md",
-      "Git操作.md",
-      "Home.md"
-    ],
+    "exclude": [],
     "order": [
-      "Home.md"
+      "构建:-Jekyll-Quick-Start.md",
+      "构建.md"
     ]
   },
   "separator": ":-",
