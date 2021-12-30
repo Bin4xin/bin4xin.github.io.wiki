@@ -5,7 +5,12 @@
     "category-1": "{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [],
+    "exclude": [
+      "Git操作:-Git-push.md",
+      "Git操作:-Git全局禁止上传.md",
+      "Git操作.md",
+      "Home.md"
+    ],
     "order": [
       "Home.md"
     ]
