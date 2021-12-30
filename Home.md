@@ -1,4 +1,4 @@
-<h1 align="center"><a href="https://sentrylab.cn/">哨兵</a></h1>
+<h1 align="center"><img src="https://sentrylab.cn/assets/img/logo-small.svg" width = "40" height = "20" alt="sentrylab"/><a href="https://sentrylab.cn/">哨兵</a></h1>
 
 <div align="center">
 
