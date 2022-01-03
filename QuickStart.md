@@ -27,6 +27,12 @@ $ git clone https://github.com/Bin4xin/bin4xin.github.io.wiki.git
 
 然后就会看到一个${代码仓库}.wiki.git的目录，接下来就可以在本地进行编写了，然后通过git提交管理。
 
+> *Tips:*
+> 
+> - 本地构建demo请参考[Jekyll-Quick-Start](./构建%3A-Jekyll-Quick-Start)
+> 
+> - 或者借用action进行构建[sentrylab-blog-Quick-Start](./构建%3A-sentrylab-blog-Quick-Start)
+
 ### 目录结构
 
 一个标准的wiki目录结构如下:
