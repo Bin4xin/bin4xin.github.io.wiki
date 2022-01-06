@@ -1,4 +1,3 @@
-
 - 命令行：
 
 ```bash
@@ -12,6 +11,16 @@ git commit -m "[`date +%Y/%m/%d/%T`]<移除::.DS_Store>: commit by `git config -
 #Windows
 > (windows Git Bash) git commit -m "[`date +%Y/%m/%d/%T`]<测试::GitBash on MSWin>: commit by `git config --global --list|grep user.name|awk -F"=" '{print $2}'`"
 #[SCS-1.0-dev bfc8df8] [2021/12/07/13:59:59]<测试::GitBash on MSWin>: commit by sentryCyberSec
+git push -u origin main
+```
+
+```bash
+echo "# ladder" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin git@github.com:Bin4xin/ladder.git
 git push -u origin main
 ```
 
