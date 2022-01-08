@@ -1,5 +1,5 @@
 * [Home](./Home)
-* [*快速开始*](./QuickStart)
+* [*快速开始*](./wiki-QuickStart)
 * [Git操作](./Git操作)
     * [Git认证](./Git操作%3A-Git认证)
     * [Git全局禁止上传](./Git操作-Git全局禁止上传)

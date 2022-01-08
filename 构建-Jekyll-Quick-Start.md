@@ -35,5 +35,5 @@ jekyll build
 
 在MacOS BigSur v11.2下测试无任何问题，之后在博客文件夹根目录下`jekyll serve -P 80` 或`bundle exec jekyll server -P 80`即可运行demo，可参考：
 
-- [#markdown语法介绍与批注](https://about.sentrylab.cn/news/sentry-lab-markdown-usage/)
+- [~~markdown语法介绍与批注~~](https://about.sentrylab.cn/news/sentry-lab-markdown-usage/)
 - [Jekyll for linux.服务器部署历程](https://www.sentrylab.cn/blog/2019/jekyll/in/linux/)
