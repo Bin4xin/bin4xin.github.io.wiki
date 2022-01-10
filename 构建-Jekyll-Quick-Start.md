@@ -37,3 +37,12 @@ jekyll build
 
 - [~~markdown语法介绍与批注~~](https://about.sentrylab.cn/news/sentry-lab-markdown-usage/)
 - [Jekyll for linux.服务器部署历程](https://www.sentrylab.cn/blog/2019/jekyll/in/linux/)
+
+
+
+
+
+> Jekyll在本地安装的目的一般是用来方便预览网页，但其真正方便的地方是可以结合GitHub pages来快速搭建一个自己的博客页，省去了自己购买服务器和维护服务器的精力。
+>
+> Jekyll有很多模板可供选择，一般会将要发表的文章以md的格式存放在_post目录下，对应网站则会自动生成一篇文章，并会套用模板中的css样式，以达到美化界面的效果。
+
