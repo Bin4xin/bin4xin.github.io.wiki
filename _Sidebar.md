@@ -5,7 +5,7 @@
     * [Git Push](./Git操作-Git-push)
     * [Git Fork](./Git操作-Git-Fork)
     * [Git 如何Fork后保持与上游仓库同步](./Git操作-Git如何Fork后保持与上游仓库同步)
-    * [Git 删除分支](./Git操作-Git如何Fork后保持与上游仓库同步)
+    * [Git 删除分支](./Git操作-删除分支)
     * [Git 如何贡献仓库代码](./Git操作-Git如何贡献仓库代码)
     * [Git wiki搭建快速开始](./Git操作-wiki-QuickStart)
     * [Git 提交issues](./Git操作-提交issues)
