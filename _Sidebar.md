@@ -6,7 +6,7 @@
   * [Git Fork](./Git操作-Git-Fork)
   * [Git 如何Fork后保持与上游仓库同步](./Git操作-Git如何Fork后保持与上游仓库同步)
   * [Git 删除分支](./Git操作-Git如何Fork后保持与上游仓库同步)
-  * [Git 解决占用空间太大](./Git操作-仓库文件夹占用太大如何解决.md)
+  * [Git 解决占用空间太大](./Git操作-仓库文件夹占用太大如何解决)
   * [Git 如何贡献仓库代码](./Git操作-Git如何贡献仓库代码)
   * [Git wiki搭建快速开始](./Git操作-wiki-QuickStart)
   * [Git 提交issues](./Git操作-提交issues)
