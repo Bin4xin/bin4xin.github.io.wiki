@@ -50,22 +50,45 @@ _site
 
 - 1)查找出大文件
   - `$ git rev-list --objects --all | grep "$(git verify-pack -v .git/objects/pack/*.idx | sort -k 3 -n | tail -5 | awk '{print$1}')"`
-  - 当然也可以适当加大`tail -5`为`tail -500`，方便排查哪些文件是历史以上传上去而当下已经不需要的；
+  - 当然也可以适当加大范围`tail -5 -> tail -500`，方便排查哪些文件是历史已经上传上去而当下已经不需要的；
   - 假设删除`e0e1dc539347746ae0481378660fc8f69be82b06 backup/归档.zip`
 - 2)删除
   - `$ git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch backup/归档.zip' --tag-name-filter cat -- --all`
   - 或者确认文件夹已经不使用的情况下可以直接删除文件夹
-    - `$ git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch backup' --tag-name-filter cat -- --all`
+    - `backup/归档.zip -> backup`
 - 3)重复上述的2)命令几次，大致确定1)查找出的文件都是不需要的情况下，往下执行；
+
+此次删除的基本都是陈图和备份：
+
+```bash
+>history|grep "git filter-branch"
+
+9007  git filter-branch -f --index-filter 'git rm --cached --ignore-unmatch chrome-linux.zip'
+9963  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch static' --tag-name-filter cat -- --all
+9972  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/img/blog/2016/' --tag-name-filter cat -- --all
+9973  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/img/events/' --tag-name-filter cat -- --all
+9974  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch _site/' --tag-name-filter cat -- --all
+9976  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/img/blog/2018/' --tag-name-filter cat -- --all
+9977  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/img/blog/2017/' --tag-name-filter cat -- --all
+9978  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/slides/' --tag-name-filter cat -- --all
+9979  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/img/project/' --tag-name-filter cat -- --all
+9980  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/img/service/' --tag-name-filter cat -- --all
+9987  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch backup' --tag-name-filter cat -- --all
+9988  git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ignore-unmatch assets/img/blog/2015/' --tag-name-filter cat -- --all
+```
+
 - 4)强制推送仓库
   - `$ git push --force --all`
 - 5)等待4)完成后，服务端的仓库基本就完成了所操作的占用减少，我们所感知的就是克隆的时候仓库体积会相对来说小一些；
-- 6)本地仓库减少占用
-  - `$ rm -rf .git/refs/original/`
-  - `$ git reflog expire --expire=now --all`
-  - `$ git gc --prune=now`
+- 6)本地仓库减少占用，执行如下：
 
-操作后：
+```bash
+$ rm -rf .git/refs/original/
+$ git reflog expire --expire=now --all
+$ git gc --prune=now`
+```
+
+操作后从`315M 减少-> 87M`：
 
 ```bash
 [bin4xin.github.io]-git:(main)>du -d 1 -h
@@ -82,3 +105,6 @@ _site
 ```
 
 以上。
+
+- 参考
+  - [解决github项目体积过大的问题](https://juejin.cn/post/6844903848864137229)
