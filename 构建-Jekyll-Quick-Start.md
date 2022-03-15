@@ -35,12 +35,11 @@ jekyll build
 
 在MacOS BigSur v11.2下测试无任何问题，之后在博客文件夹根目录下`jekyll serve -P 80` 或`bundle exec jekyll server -P 80`即可运行demo，可参考：
 
+- [Jekyll for linux.服务器部署历程](https://sentrylab.cn/blog/2019/jekyll/in/linux/)
+- [QUICK START](https://sentrylab.cn/usage/)
+
+---
 - [~~markdown语法介绍与批注~~](https://about.sentrylab.cn/news/sentry-lab-markdown-usage/)
-- [Jekyll for linux.服务器部署历程](https://www.sentrylab.cn/blog/2019/jekyll/in/linux/)
-
-
-
-
 
 > Jekyll在本地安装的目的一般是用来方便预览网页，但其真正方便的地方是可以结合GitHub pages来快速搭建一个自己的博客页，省去了自己购买服务器和维护服务器的精力。
 >
