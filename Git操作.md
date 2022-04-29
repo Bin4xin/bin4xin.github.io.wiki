@@ -9,3 +9,4 @@
   * [Git 如何贡献仓库代码](./Git操作-Git如何贡献仓库代码)
   * [Git wiki搭建快速开始](./Git操作-wiki-QuickStart)
   * [Git 提交issues](./Git操作-提交issues)
+  * [Git 本地仓库放弃修改代码覆盖到远程仓库](./Git操作-本地仓库放弃修改代码覆盖到远程仓库)
