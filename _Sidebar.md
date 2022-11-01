@@ -11,6 +11,7 @@
   * [Git wiki搭建快速开始](./Git操作-wiki-QuickStart)
   * [Git 提交issues](./Git操作-提交issues)
   * [Git 本地仓库放弃修改代码覆盖到远程仓库](./Git操作-本地仓库放弃修改代码覆盖到远程仓库)
+  * [Git 如何隐藏您的邮件信息](./Git操作-如何隐藏您的邮件信息)
 * [构建](./构建)
     * [Jekyll-Quick-Start](./构建-Jekyll-Quick-Start)
     * [sentrylab-blog-Quick-Start](./构建-sentrylab-blog-Quick-Start)
