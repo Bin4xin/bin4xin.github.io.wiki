@@ -1,29 +1,66 @@
-Git如何Fork后保持与上游仓库同步
+# 🔄 Fork 后保持与上游仓库同步
 
-- 首先，确定你的仓库源地址（即fork后的地址），执行下面命令查看仓库路径
+> Fork 仓库后，如何将上游（原仓库）的最新更新同步到你的仓库。
 
-```
+---
+
+## 操作步骤
+
+### 1. 查看当前远程仓库地址
+
+```bash
 git remote -v
 ```
 
-- 然后去配置原仓库的路径，即配置上游仓库的路径
+输出示例：
 
 ```
-git remote add upstream https://github.com/Bin4xin/bin4xin.github.io.git
+origin  https://github.com/YOUR_USERNAME/REPO.git (fetch)
+origin  https://github.com/YOUR_USERNAME/REPO.git (push)
 ```
 
-- 抓取原仓库的修改文件
+### 2. 配置上游仓库路径
 
+```bash
+git remote add upstream https://github.com/ORIGINAL_OWNER/REPO.git
 ```
+
+### 3. 抓取上游仓库的修改
+
+```bash
 git fetch upstream
 ```
 
-- 将你的本地仓库和上游仓库进行合并（若提示拒绝合并不相关的历史，可以用下面的这个指令）
+### 4. 合并上游修改到本地
 
+```bash
+git merge upstream/main
 ```
- git merge upstream/master --allow-unrelated-histories
+
+> ⚠️ 若提示拒绝合并不相关的历史，可以使用以下命令：
+>
+> ```bash
+> git merge upstream/main --allow-unrelated-histories
+> ```
+
+### 5. 推送到你的远程仓库
+
+此时本地仓库已与上游同步，如需同步你的 GitHub 远程仓库：
+
+```bash
+git push
 ```
 
+---
 
+## 💡 Tips
 
-此时，你的本地仓库就已经和上游仓库保持同步了，但是你fork下来的仓库，还在你的GitHub上保存着，并未受到影响，如果你想将你自己的远程仓库再和本地保持同步，只需要再push一下即可。
+- 建议定期同步上游仓库，保持你的 Fork 版本为最新
+- 如果主分支名称为 `master`，请将上述命令中的 `main` 替换为 `master`
+- 同步前建议先提交或暂存本地修改，避免冲突
+
+---
+
+## 🔗 参考
+
+- [GitHub Docs - Syncing a fork](https://docs.github.com/cn/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork)
