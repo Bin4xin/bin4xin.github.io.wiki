@@ -1,4 +1,4 @@
-# ⚡ sentrylab-blog Quick Start
+# sentrylab-blog Quick Start
 
 > 哨兵博客快速开始，了解文件夹结构、Markdown 语法与 Liquid 模板语法。
 
@@ -60,7 +60,7 @@ _variable = "本阿信"
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [Jekyll Quick Start](./构建-Jekyll-Quick-Start)
 - [如何利用本仓库生成文章](./构建-如何利用本仓库生成文章)

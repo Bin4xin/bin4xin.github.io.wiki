@@ -1,4 +1,4 @@
-# 🚫 Git 全局禁止上传
+# Git 全局忽略文件
 
 > 通过全局 `.gitignore` 配置，禁止特定文件类型提交到仓库。
 
@@ -32,14 +32,13 @@ _site/
 
 ---
 
-## 💡 Tips
-
-- `.DS_Store` 是 macOS 系统自动生成的目录描述文件，对项目无意义，建议全局忽略
-- `.gitignore_global` 对所有本地仓库生效，适合配置通用的忽略规则
-- 单个项目的忽略规则请在项目根目录的 `.gitignore` 中配置
+> [!TIP]
+> - `.DS_Store` 是 macOS 系统自动生成的目录描述文件，对项目无意义，建议全局忽略。
+> - `.gitignore_global` 对所有本地仓库生效，适合配置通用的忽略规则。
+> - 单个项目的忽略规则请在项目根目录的 `.gitignore` 中配置。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [Git 官方文档 - .gitignore](https://git-scm.com/docs/gitignore)

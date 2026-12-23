@@ -1,4 +1,4 @@
-# ↩️ 本地仓库与远程仓库保持一致
+# 本地仓库与远程仓库保持一致
 
 > 放弃本地修改，强制覆盖为远程最新代码。
 
@@ -24,7 +24,8 @@ git fetch --all
 git reset --hard origin/main
 ```
 
-> 💡 如果主分支名称为 `master`，请将 `main` 替换为 `master`。
+> [!TIP]
+> 如果主分支名称为 `master`，请将 `main` 替换为 `master`。
 
 ### 3. 拉取最新代码
 
@@ -34,14 +35,17 @@ git pull
 
 ---
 
-## 💡 Tips
+## 注意事项
 
-- 此操作会 **丢弃所有本地未提交的修改**，请谨慎使用
-- 可以将 `git config` 替换为 `git config --global` 以便为所有仓库设置缺省的配置项
-- 也可以在每次执行 `pull` 命令时添加 `--rebase`、`--no-rebase` 或 `--ff-only` 参数覆盖缺省设置
+> [!WARNING]
+> 重置操作会 **丢弃所有本地未提交的修改**。执行前请确认工作区内容已备份或不再需要。
+
+> [!TIP]
+> - 可以将 `git config` 替换为 `git config --global`，为所有仓库设置默认配置。
+> - 执行 `pull` 时也可以添加 `--rebase`、`--no-rebase` 或 `--ff-only` 参数覆盖默认行为。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [Git pull 强制覆盖本地文件](https://blog.csdn.net/tmtongming/article/details/73178997)

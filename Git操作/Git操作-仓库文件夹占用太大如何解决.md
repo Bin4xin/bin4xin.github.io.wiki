@@ -1,4 +1,4 @@
-# 💾 仓库文件夹占用太大如何解决
+# 清理 Git 仓库体积
 
 > 排查并清理 .git 历史中的大文件，压缩仓库体积。
 
@@ -26,9 +26,10 @@ $ du -d 1 -h
 
 ## Step 0：配置 .gitignore
 
-> 💡 一个 Git 仓库在提交代码前需注意项目根目录创建 `.gitignore` 文件，顾名思义：Git 忽略上传的文件。在上传之前一定要检查，且尽量不要提交大容量二进制文件（若非必要）。
+> [!TIP]
+> 提交前请检查项目根目录的 `.gitignore`，并尽量避免提交不必要的大型二进制文件。
 >
-> 更多可以参考 [Git 全局禁止上传](https://github.com/Bin4xin/bin4xin.github.io/wiki/Git%E6%93%8D%E4%BD%9C-Git%E5%85%A8%E5%B1%80%E7%A6%81%E6%AD%A2%E4%B8%8A%E4%BC%A0)
+> 更多内容参见 [Git 全局忽略文件](https://github.com/Bin4xin/bin4xin.github.io/wiki/Git%E6%93%8D%E4%BD%9C-Git%E5%85%A8%E5%B1%80%E7%A6%81%E6%AD%A2%E4%B8%8A%E4%BC%A0)
 
 ```gitignore
 .DS_Store
@@ -60,7 +61,8 @@ _site
 git rev-list --objects --all | grep "$(git verify-pack -v .git/objects/pack/*.idx | sort -k 3 -n | tail -5 | awk '{print$1}')"
 ```
 
-> 💡 可以适当加大范围 `tail -5` → `tail -500`，方便排查哪些文件是历史已上传而当下不再需要的。
+> [!TIP]
+> 可以适当加大范围 `tail -5` → `tail -500`，方便排查哪些文件是历史已上传而当下不再需要的。
 
 ---
 
@@ -74,7 +76,8 @@ git filter-branch --force --prune-empty --index-filter \
   --tag-name-filter cat -- --all
 ```
 
-> 💡 如果确认整个文件夹已不再使用，可以直接删除文件夹（如 `backup`）。
+> [!TIP]
+> 如果确认整个文件夹已不再使用，可以直接删除文件夹（如 `backup`）。
 
 ---
 
@@ -95,6 +98,9 @@ git filter-branch --force --prune-empty --index-filter 'git rm -rf --cached --ig
 
 ## Step 4：强制推送仓库
 
+> [!WARNING]
+> `git push --force --all` 会重写远程分支历史。推送前请备份仓库、与协作者确认，并确认操作的是目标仓库。
+
 ```bash
 git push --force --all
 ```
@@ -102,6 +108,9 @@ git push --force --all
 ---
 
 ## Step 5：清理本地仓库
+
+> [!WARNING]
+> 删除 `refs/original` 会移除 `filter-branch` 的恢复引用。请确认历史清理结果正确且备份可用后再执行。
 
 ```bash
 rm -rf .git/refs/original/
@@ -131,6 +140,6 @@ $ du -d 1 -h
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [解决 github 项目体积过大的问题](https://juejin.cn/post/6844903848864137229)

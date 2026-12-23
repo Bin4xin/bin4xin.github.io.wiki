@@ -1,4 +1,4 @@
-# ⬆️ Git Push
+# Git Push
 
 > Git 提交与推送操作指南。
 
@@ -57,7 +57,8 @@ git push
 - 可以添加提交模板加上时间戳
   - [参考链接](https://blog.csdn.net/Q748893892/article/details/102460868)
 
-> 💡 **Tips:** 全新的仓库若希望修改默认的 master 分支，可以使用 `git branch -M main` 修改分支名称。
+> [!TIP]
+> 全新的仓库若希望修改默认的 master 分支，可以使用 `git branch -M main` 修改分支名称。
 
 ---
 
@@ -75,6 +76,6 @@ git push
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [Git 官方文档 - git-push](https://git-scm.com/docs/git-push)

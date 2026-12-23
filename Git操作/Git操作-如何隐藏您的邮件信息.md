@@ -1,4 +1,4 @@
-# 🔒 如何隐藏您的邮件信息
+# 隐藏 GitHub 邮箱地址
 
 > GitHub 邮箱隐私保护设置与本地 Git 配置。
 
@@ -6,7 +6,8 @@
 
 ## Step 1：确保您的 Email 处于保护状态
 
-> ⚠️ **重要：** 如果您勾选了 `Keep my email addresses private`，那么请一定要进行下面的本地配置，否则会报错：
+> [!IMPORTANT]
+> 如果您勾选了 `Keep my email addresses private`，请完成以下本地配置，否则推送会被拒绝：
 >
 > `! [remote rejected] master -> master (push declined due to email privacy restrictions)`
 
@@ -50,7 +51,7 @@ git config --global --list
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [Meaning of the GitHub message: push declined due to email privacy restrictions](https://stackoverflow.com/questions/43378060/meaning-of-the-github-message-push-declined-due-to-email-privacy-restrictions)
 - [Setting your commit email address](https://docs.github.com/cn/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address#about-commit-email-addresses)

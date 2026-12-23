@@ -1,4 +1,4 @@
-# 🚀 Actions Quick Start
+# GitHub Actions Quick Start
 
 > 快速上手 GitHub Actions，创建并运行您的第一个自动化工作流。
 
@@ -97,16 +97,15 @@ jobs:
 
 ---
 
-## 💡 Tips
-
-- 工作流文件必须放在 `.github/workflows` 目录下才能被 GitHub 识别
-- `on` 字段定义了触发工作流的事件类型
-- `jobs` 下可以定义多个作业，每个作业可以运行在不同的操作系统上
-- `steps` 中的每个步骤按顺序执行
+> [!TIP]
+> - 工作流文件必须放在 `.github/workflows` 目录下才能被 GitHub 识别。
+> - `on` 字段定义了触发工作流的事件类型。
+> - `jobs` 下可以定义多个作业，每个作业可以运行在不同的操作系统上。
+> - `steps` 中的每个步骤按顺序执行。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [Quickstart for GitHub Actions](https://docs.github.com/cn/actions/quickstart)
 - [Workflow syntax for GitHub Actions](https://docs.github.com/cn/actions/using-workflows/workflow-syntax-for-github-actions)

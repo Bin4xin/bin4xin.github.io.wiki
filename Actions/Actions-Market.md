@@ -1,4 +1,4 @@
-# 🛒 Actions 市场
+# GitHub Actions 市场
 
 > 探索 GitHub Marketplace 中的 Actions，复用社区与官方发布的工作流组件。
 
@@ -76,16 +76,15 @@
 
 ---
 
-## 💡 Tips
-
-- 优先选择 **官方发布** 或 **星标数高** 的 Actions，确保安全性和稳定性
-- 使用 `@v4` 等版本标签锁定主版本号，避免自动更新导致兼容性问题
-- 定期检查 Action 的更新日志，及时升级到最新版本
-- 注意 Actions 的权限设置，避免授予不必要的 `permissions`
+> [!TIP]
+> - 优先选择 **官方发布** 或 **星标数高** 的 Actions，确保安全性和稳定性。
+> - 使用 `@v4` 等版本标签锁定主版本号，避免自动更新导致兼容性问题。
+> - 定期检查 Action 的更新日志，及时升级到最新版本。
+> - 注意 Actions 的权限设置，避免授予不必要的 `permissions`。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [GitHub Marketplace - Actions](https://github.com/marketplace?type=actions)
 - [GitHub Docs - Using actions](https://docs.github.com/cn/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idstepsuses)

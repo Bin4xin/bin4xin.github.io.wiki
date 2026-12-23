@@ -1,4 +1,4 @@
-# 💾 Actions 缓存
+# GitHub Actions 缓存
 
 > 了解 GitHub Actions 的缓存机制与最佳实践，加速工作流运行。
 
@@ -141,16 +141,15 @@ jobs:
 
 ---
 
-## 💡 Tips
-
-- 缓存有效期为 **7 天**，超过后自动清除
-- 缓存按分支隔离，不同分支的缓存互不影响（`default` 分支的缓存对所有分支可见）
-- `key` 越精确越好，避免使用过于宽泛的匹配规则
-- 合理使用 `restore-keys` 回退机制，提高缓存命中率
+> [!TIP]
+> - 缓存有效期为 **7 天**，超过后自动清除。
+> - 缓存按分支隔离，不同分支的缓存互不影响（`default` 分支的缓存对所有分支可见）。
+> - `key` 越精确越好，避免使用过于宽泛的匹配规则。
+> - 合理使用 `restore-keys` 回退机制，提高缓存命中率。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [actions/cache 官方仓库](https://github.com/actions/cache)
 - [GitHub Docs - Caching dependencies](https://docs.github.com/cn/actions/use-caching-and-dependency-management/caching-dependencies-to-speed-up-workflows)

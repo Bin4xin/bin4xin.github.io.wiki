@@ -1,4 +1,4 @@
-# 🔄 Fork 后保持与上游仓库同步
+# Fork 后同步上游仓库
 
 > Fork 仓库后，如何将上游（原仓库）的最新更新同步到你的仓库。
 
@@ -37,7 +37,8 @@ git fetch upstream
 git merge upstream/main
 ```
 
-> ⚠️ 若提示拒绝合并不相关的历史，可以使用以下命令：
+> [!WARNING]
+> 只有确认两个分支确实来自独立历史且需要合并时，才使用以下命令：
 >
 > ```bash
 > git merge upstream/main --allow-unrelated-histories
@@ -53,14 +54,13 @@ git push
 
 ---
 
-## 💡 Tips
-
-- 建议定期同步上游仓库，保持你的 Fork 版本为最新
-- 如果主分支名称为 `master`，请将上述命令中的 `main` 替换为 `master`
-- 同步前建议先提交或暂存本地修改，避免冲突
+> [!TIP]
+> - 建议定期同步上游仓库，保持你的 Fork 版本为最新。
+> - 如果主分支名称为 `master`，请将上述命令中的 `main` 替换为 `master`。
+> - 同步前建议先提交或暂存本地修改，避免冲突。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [GitHub Docs - Syncing a fork](https://docs.github.com/cn/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork)

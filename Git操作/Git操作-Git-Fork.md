@@ -1,4 +1,4 @@
-# 🍴 Git Fork
+# Git Fork
 
 > Fork 仓库操作指南。
 
@@ -57,14 +57,13 @@ upstream  https://github.com/ORIGINAL_OWNER/REPO.git (push)
 
 ---
 
-## 💡 Tips
-
-- Fork 后建议立即配置上游仓库（`upstream`），方便后续同步
-- 在发起 Pull Request 前，先同步上游仓库的最新代码，减少合并冲突
-- Fork 的仓库与原始仓库是独立的，原始仓库的删除不会影响你的 Fork
+> [!TIP]
+> - Fork 后建议立即配置上游仓库（`upstream`），方便后续同步。
+> - 在发起 Pull Request 前，先同步上游仓库的最新代码，减少合并冲突。
+> - Fork 的仓库与原始仓库是独立的，原始仓库的删除不会影响你的 Fork。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [GitHub Docs - Fork a repo](https://docs.github.com/cn/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo)

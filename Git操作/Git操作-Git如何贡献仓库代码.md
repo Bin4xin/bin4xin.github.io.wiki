@@ -1,4 +1,4 @@
-# 🤝 Git 如何贡献仓库代码
+# Git 贡献指南
 
 > 向开源项目贡献代码的完整流程。
 
@@ -39,7 +39,8 @@ git remote add upstream https://github.com/ORIGINAL_OWNER/REPO.git
 git checkout -b feature/your-feature-name
 ```
 
-> 💡 分支命名建议：`feature/功能描述`、`fix/问题描述`、`docs/文档更新`
+> [!TIP]
+> 分支命名建议：`feature/功能描述`、`fix/问题描述`、`docs/文档更新`。
 
 ### Step 5：修改代码并提交
 
@@ -114,17 +115,16 @@ git rebase main
 
 ---
 
-## 💡 Tips
-
-- 一个 PR 只做一件事，保持修改范围小且聚焦
-- PR 描述要清晰明了，方便维护者理解你的意图
-- 遵循目标项目的代码风格和贡献规范（通常在 `CONTRIBUTING.md` 中说明）
-- 保持耐心，维护者可能需要时间来 review 你的 PR
-- 如遇合并冲突，先同步上游代码再解决冲突
+> [!TIP]
+> - 一个 PR 只做一件事，保持修改范围小且聚焦。
+> - PR 描述要清晰明了，方便维护者理解你的意图。
+> - 遵循目标项目的代码风格和贡献规范（通常在 `CONTRIBUTING.md` 中说明）。
+> - 保持耐心，维护者可能需要时间来 review 你的 PR。
+> - 如遇合并冲突，先同步上游代码再解决冲突。
 
 ---
 
-## 🔗 参考
+## 参考链接
 
 - [GitHub Docs - Creating a pull request](https://docs.github.com/cn/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)
 - [GitHub Docs - About pull requests](https://docs.github.com/cn/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)

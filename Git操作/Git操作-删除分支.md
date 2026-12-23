@@ -1,4 +1,4 @@
-# 🗑️ Git 删除分支
+# 删除 Git 分支
 
 > 删除本地与远程分支的操作步骤与注意事项。
 
@@ -27,7 +27,8 @@ git branch -a
 
 假设需要删除 `master` 与 `about` 分支：
 
-> ⚠️ **注意：** 如果你当前正处于要删除的分支上，请先切换分支：
+> [!NOTE]
+> 如果你当前正处于要删除的分支上，请先切换分支：
 >
 > ```bash
 > git checkout main
@@ -74,12 +75,11 @@ git branch -a
 
 ---
 
-## 💡 Tips
-
-- `git branch -d` 只能删除已合并的分支，如需强制删除请使用 `git branch -D`
-- 删除远程分支后，其他人需要执行 `git fetch -p` 同步分支状态
-
-> **常见错误：**
+> [!TIP]
+> - `git branch -d` 只能删除已合并的分支，如需强制删除请使用 `git branch -D`。
+> - 删除远程分支后，其他人需要执行 `git fetch -p` 同步分支状态。
+>
+> **常见错误**
 >
 > `error: unable to push to unqualified destination: remoteBranchName`
 >
