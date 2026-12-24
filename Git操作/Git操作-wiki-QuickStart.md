@@ -39,8 +39,8 @@ git clone https://github.com/Bin4xin/bin4xin.github.io.wiki.git
 然后就会看到一个 `${代码仓库}.wiki.git` 的目录，接下来就可以在本地进行编写，然后通过 Git 提交管理。
 
 > [!TIP]
-> - 本地构建站点请参考 [Jekyll Quick Start](../构建/构建-Jekyll-Quick-Start)。
-> - 也可以参考 [sentrylab-blog Quick Start](../构建/构建-sentrylab-blog-Quick-Start) 了解站点运行方式。
+> - 本地构建站点请参考 [Jekyll Quick Start](./构建-Jekyll-Quick-Start)。
+> - 也可以参考 [sentrylab-blog Quick Start](./构建-sentrylab-blog-Quick-Start) 了解站点运行方式。
 
 ---
 

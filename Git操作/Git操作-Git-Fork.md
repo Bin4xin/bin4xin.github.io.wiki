@@ -16,7 +16,7 @@ Fork 是 GitHub 提供的一种仓库复制机制。当你 Fork 一个仓库时�
 
 在 GitHub 上打开目标仓库页面，点击右上角的 **Fork** 按钮。
 
-![Fork 按钮位置](https://docs.github.com/assets/cb-33721/images/help/repository/fork_button.png)
+![Fork 按钮位置](https://docs.github.com/assets/images/help/repository/fork-button.png)
 
 ### 2. 克隆 Fork 后的仓库到本地
 
